@@ -1,0 +1,20 @@
+# Secrets — never commit
+.env
+
+# Raw data (too big for the repo)
+data/raw/
+
+# processed data (too for repo)
+data/processed/online_retail_cleaned.csv
+data/processed/transactions.csv 
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# OS junk
+.DS_Store
+Thumbs.db

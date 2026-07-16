@@ -1,0 +1,1 @@
+SELECT MAX(InvoiceDate) FROM transactions;
