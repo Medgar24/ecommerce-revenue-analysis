@@ -7,6 +7,9 @@
 
 🔗 **[Live Tableau Dashboard](https://public.tableau.com/views/OnlineRetail_17834979773060/Dashboard1?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)** &nbsp;|&nbsp; Built by **Maia Edgar**
 
+**[Python Cleaning Breakdown Part 1](https://medgar24.github.io/ecommerce-revenue-analysis/outputHTMLs/01_cleaning.html):** &nbsp;|&nbsp; View
+**[Python AI Categorization Breakdown Part 2](https://medgar24.github.io/ecommerce-revenue-analysis/outputHTMLs/03_ai_categorization.html):** &nbsp;|&nbsp; View
+
 ## The headline finding
 
 This wholesaler depends heavily on a small core of customers:
