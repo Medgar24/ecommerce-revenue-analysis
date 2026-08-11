@@ -26,7 +26,7 @@ ORDER BY revenue DESC LIMIT 10;
 SELECT Country, SUM(Revenue) AS revenue
 FROM transactions
 GROUP BY Country ORDER BY revenue DESC;
--- A4: UK is ~96%. Dwarfs Western Western European.
+-- A4: UK is ~85%. Dwarfs Western Western European.
 
 -- Q5: How concentrated is the revenue among customers?
 -- Revenue per customer
