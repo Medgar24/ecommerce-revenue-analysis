@@ -47,7 +47,7 @@ This wholesaler depends heavily on a small core of customers:
   
 - **Non-product codes** (postage, fees) are excluded from product/category views but kept in total revenue.
   
-- **UK = ~96% of revenue**, dwarfing a small Western-European tail.
+- **UK = ~85% of revenue**, dwarfing a small Western-European tail.
   
 - **Home Décor + Kitchen & Dining ≈ 50%** of merchandise revenue.
 
